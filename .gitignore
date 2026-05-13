@@ -1,0 +1,4 @@
+/ejecutable/
+/build/
+*.exe
+*.pkg
